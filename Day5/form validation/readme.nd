@@ -1,0 +1,17 @@
+# Day 5 – Login Form Validation
+
+
+## 📌 Project Description
+This project demonstrates **basic form validation** using **JavaScript DOM manipulation**.
+
+
+---
+
+
+## 🔍 Concepts Covered
+
+
+### 1. Input Values
+Reading user input using `.value`.
+```js
+input.value
